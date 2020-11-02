@@ -22,8 +22,6 @@
 |	GET	|	/users/22/answers	|	Gets an HTML based list of answers for user with id of 22	|
 |		|		|		|
 |**Comments**|||
-|		|		|		|
-
 |	GET	|	/answers/12/comments/new	|	Shows a form to create a new comment for answer with id 12 on question with id of 13.	|
 |	POST	|	/answers/12/comments	|	Creates a new comment for answer 12 on question 13	|
 |	GET	|	/comments/1/edit	|	Shows a form to edit your comment for answer 12 on question 13.	|
