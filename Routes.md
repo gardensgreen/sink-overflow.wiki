@@ -39,7 +39,6 @@
 |	GET	|	/users/22/votes	|	Gets an HTML based list of all upvoted questions	|
 |		|		|		|
 |**VotesOnAnswers**|||
-|		|		|		|
 |	GET	|	/answers/13/votes	|	Get the vote count for answer with id 13(Upvote - Downvote)	|
 |	POST	|	/answers/12/votes/	|	Add a vote to answer with id 12	|
 |	DELETE	|	/votes/1/delete	|	Deletes vote on answer with id of 12	|
